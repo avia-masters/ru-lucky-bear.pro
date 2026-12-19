@@ -151,76 +151,6 @@
     .lb-slider-equal__media { width: 100%; height: 100%; display: block; object-fit: cover; }
     @keyframes lb-equal-scroll { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
 
-    /* Bonus Timeline */
-    .lb-bonus-light {
-      width: 100%; max-width: 980px; margin: 0 auto; padding: 0 var(--lb-gutter); box-sizing: border-box; text-align: center;
-    }
-    .lb-bonus-light__title {
-      margin: 0 0 28px; font-family: var(--lb-font-display); font-size: clamp(32px, 5vw, 52px);
-      font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; line-height: 1.1;
-    }
-    .lb-bonus-light__title-dark { color: var(--lb-c-111117); }
-    .lb-bonus-light__title-blue { color: var(--lb-c-2A7AD9); }
-    .lb-bonus-light__lead {
-      margin: 0 auto 24px; max-width: 640px; font-family: var(--lb-font-body);
-      font-size: 16px; line-height: 1.55; color: var(--lb-c-25475C);
-    }
-    .lb-bonus-light__card {
-      border-radius: 32px; padding: 36px 36px 32px; background: #FFFFFF;
-      border: 1px solid rgba(42, 122, 217, 0.14); text-align: center; box-shadow: 0 18px 42px rgba(9, 9, 28, 0.10);
-    }
-    .lb-bonus-light__card-title {
-      margin: 0 0 8px; font-family: var(--lb-font-display); font-size: clamp(28px, 3.5vw, 40px);
-      font-weight: 700; text-transform: uppercase; color: var(--lb-c-2A7AD9); line-height: 1.1;
-    }
-    .lb-bonus-light__steps {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; position: relative; margin: 0 0 28px;
-    }
-    .lb-bonus-light__steps::before {
-      content: ""; position: absolute; left: 12.5%; right: 12.5%; top: 50%; height: 2px; margin-top: -1px;
-      background: linear-gradient(90deg, var(--lb-c-2A7AD9) 0 30%, #C9D6E4 30% 100%); z-index: 0;
-    }
-    .lb-bonus-light__step {
-      position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
-      gap: 8px; min-height: 176px; padding: 18px 10px 16px; border-radius: 20px;
-      background: #EEF4FA; border: 1px solid rgba(42, 122, 217, 0.12); text-align: center;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    .lb-bonus-light__step:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(42, 122, 217, 0.14); }
-    .lb-bonus-light__step-top {
-      margin: 0; font-family: var(--lb-font-body); font-size: 12px; font-weight: 700;
-      letter-spacing: 0.08em; text-transform: uppercase; color: var(--lb-c-25475C);
-    }
-    .lb-bonus-light__step-bottom {
-      margin: 0; font-family: var(--lb-font-body); font-size: 15px; font-weight: 700;
-      line-height: 1.3; color: var(--lb-c-111117); white-space: nowrap;
-    }
-    .lb-bonus-light__step-icon {
-      width: 64px; height: 64px; object-fit: contain;
-      filter: brightness(0) saturate(100%) invert(26%) sepia(28%) saturate(900%) hue-rotate(176deg) brightness(0.9);
-    }
-    .lb-bonus-light__step--active {
-      background: var(--lb-c-2A7AD9); border-color: var(--lb-c-2A7AD9); box-shadow: 0 14px 30px rgba(42, 122, 217, 0.30);
-    }
-    .lb-bonus-light__step--active .lb-bonus-light__step-icon { filter: brightness(0) invert(1); }
-    .lb-bonus-light__step--active .lb-bonus-light__step-top { color: rgba(255, 255, 255, 0.85); }
-    .lb-bonus-light__step--active .lb-bonus-light__step-bottom { color: var(--lb-c-FFFFFF); }
-    .lb-bonus-light__step-fs {
-      display: inline-block; margin-top: 2px; padding: 2px 9px; border-radius: 999px;
-      background: rgba(42, 122, 217, 0.12); color: var(--lb-c-2A7AD9);
-      font-size: 12px; font-weight: 700; letter-spacing: 0.02em;
-    }
-    .lb-bonus-light__step--active .lb-bonus-light__step-fs { background: rgba(255, 255, 255, 0.2); color: #fff; }
-    .lb-bonus-light__btn-wrap { display: flex; justify-content: center; }
-    .lb-bonus-light__btn {
-      display: inline-flex; align-items: center; justify-content: center; height: 50px; padding: 0 36px;
-      border-radius: 999px; background: var(--lb-c-2A7AD9); color: var(--lb-c-FFFFFF);
-      font-family: var(--lb-font-body); font-size: 15px; font-weight: 700; text-transform: uppercase;
-      text-decoration: none; letter-spacing: 0.03em; box-shadow: 0 10px 24px rgba(37, 137, 255, 0.28);
-      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
-    }
-    .lb-bonus-light__btn:hover { transform: translateY(-1px); background: #1d6fd4; box-shadow: 0 14px 30px rgba(37, 137, 255, 0.36); }
-
     /* Hub Sections */
     .hub__h2 { text-align: center; margin: 40px 0 16px; font-family: var(--lb-font-display); font-size: 28px; color: var(--lb-c-111117); }
     .hub { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0 auto; max-width: 1100px; }
@@ -310,20 +240,20 @@
           <img class="lb-hero-welcome__logo" src="images/logo.png" alt="Казино Лаки Бир Геймс" width="200" height="200" fetchpriority="high" decoding="async" />
           <h1 class="lb-hero-welcome__title">
             <span class="lb-hero-welcome__title-blue">Бонусы Лаки Бир</span>
-            <span class="lb-hero-welcome__title-dark">Промокоды и Акции Lucky Bear</span>
+            <span class="lb-hero-welcome__title-dark">Акции Lucky Bear Casino</span>
           </h1>
-          <p class="lb-hero-welcome__text"><strong>Бонусы Лаки Бир</strong> — это твой шанс начать игру с преимуществом. Получи до 500% на первый депозит и 250 фриспинов в популярных слотах. Используй актуальный <strong>lucky bear промокод 2026</strong> для максимальных привилегий.</p>
+          <p class="lb-hero-welcome__text"><strong>Бонусы Лаки Бир</strong> — это твой шанс увеличить банкролл. Активируй <strong>lucky bear промокод</strong> и получи до 500% на первый депозит. Играй выгодно с <strong>казино лаки бир</strong>.</p>
           <div class="lb-hero-welcome__buttons">
-            <a class="lb-hero-welcome__btn lb-hero-welcome__btn--fill" href="https://megaplay333.xyz/5f7Aw7" title="Получить бонус">Активировать бонус</a>
-            <a class="lb-hero-welcome__btn lb-hero-welcome__btn--outline" href="games.html" title="Игры Казино Лаки Бир">Выбрать игру</a>
+            <a class="lb-hero-welcome__btn lb-hero-welcome__btn--fill" href="https://megaplay333.xyz/5f7Aw7" title="Получить бонус">Забрать Бонус</a>
+            <a class="lb-hero-welcome__btn lb-hero-welcome__btn--outline" href="faq.html" title="Вопросы и ответы">Читать FAQ</a>
           </div>
         </div>
       </section>
 
-      <!-- ═══ Карусель Игр ═══ -->
+      <!-- ═══ Карусель Игр (для связности) ═══ -->
       <section class="section section--games" id="games">
         <div class="container">
-          <h2 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">Игры с бонусами в Казино Лаки Бир</h2>
+          <h2 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">Популярные игры Казино Лаки Бир</h2>
           <div class="lb-slider-equal">
             <div class="lb-slider-equal__track">
               <div class="lb-slider-equal__group">
@@ -342,48 +272,6 @@
                  <a href="https://megaplay333.xyz/5f7Aw7" class="lb-slider-equal__item" tabindex="-1"><img width="160" height="160" class="lb-slider-equal__media" src="images/wild-bounty-snowdown.jpg" alt="Wild Bounty" loading="lazy" /></a>
                  <a href="https://megaplay333.xyz/5f7Aw7" class="lb-slider-equal__item" tabindex="-1"><img width="160" height="160" class="lb-slider-equal__media" src="images/speed-roulette.jpg" alt="Speed Roulette" loading="lazy" /></a>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ═══ Бонусы ═══ -->
-      <section class="section" id="bonus" aria-label="Бонусы">
-        <div class="lb-bonus-light">
-          <h2 class="lb-bonus-light__title">
-            <span class="lb-bonus-light__title-dark">Бонусы </span><span class="lb-bonus-light__title-blue">Казино Лаки Бир</span>
-          </h2>
-          <p class="lb-bonus-light__lead">Приветственный пакет растёт с каждым депозитом. Забирай до 500% и фриспины.</p>
-          <div class="lb-bonus-light__card">
-            <h3 class="lb-bonus-light__card-title">До 500% + 250 FS</h3>
-            <div class="lb-bonus-light__steps">
-              <div class="lb-bonus-light__step lb-bonus-light__step--active">
-                <p class="lb-bonus-light__step-top">1 депозит</p>
-                <img width="130" height="130" class="lb-bonus-light__step-icon" src="images/chest-open.png" alt="Бонус" />
-                <p class="lb-bonus-light__step-bottom">до 500%</p>
-                <span class="lb-bonus-light__step-fs">стартовый</span>
-              </div>
-              <div class="lb-bonus-light__step">
-                <p class="lb-bonus-light__step-top">2 депозит</p>
-                <img width="130" height="130" class="lb-bonus-light__step-icon" src="images/chest-closed.png" alt="Бонус" />
-                <p class="lb-bonus-light__step-bottom">до 150%</p>
-                <span class="lb-bonus-light__step-fs">к пополнению</span>
-              </div>
-              <div class="lb-bonus-light__step">
-                <p class="lb-bonus-light__step-top">3 депозит</p>
-                <img width="130" height="130" class="lb-bonus-light__step-icon" src="images/chest-closed.png" alt="Бонус" />
-                <p class="lb-bonus-light__step-bottom">до 100%</p>
-                <span class="lb-bonus-light__step-fs">+ 50 FS</span>
-              </div>
-              <div class="lb-bonus-light__step">
-                <p class="lb-bonus-light__step-top">4 депозит</p>
-                <img width="130" height="130" class="lb-bonus-light__step-icon" src="images/chest-closed.png" alt="Бонус" />
-                <p class="lb-bonus-light__step-bottom">до 50%</p>
-                <span class="lb-bonus-light__step-fs">+ 200 FS</span>
-              </div>
-            </div>
-            <div class="lb-bonus-light__btn-wrap">
-              <a class="lb-bonus-light__btn" href="https://megaplay333.xyz/5f7Aw7" title="Забрать бонус Казино Лаки Бир">Забрать бонус</a>
             </div>
           </div>
         </div>
@@ -410,48 +298,58 @@
       <!-- ═══ Огромный SEO Текст ═══ -->
       <section class="section">
         <div class="info-block">
-          <h2>Финансовая математика бонусов в Lucky Bear</h2>
-          <p>Многие игроки воспринимают поощрения казино как подарок, но профессионалы знают: это инвестиционный инструмент. В <strong>Lucky Bear Casino</strong> мы разработали систему, которая позволяет конвертировать виртуальные цифры в реальный банкролл. Ключ к успеху — понимание механики начислений. Когда вы активируете <strong>лаки бир бонус за регистрацию без депозита</strong> или делаете первое пополнение, система автоматически рассчитывает ваш потенциал отыгрыша.</p>
+          <h2>Финансовая архитектура бонусов Lucky Bear</h2>
+          <p>Добро пожаловать в раздел, где мы разбираем экономику азартных игр без маркетинговой шелухи. В <strong>Lucky Bear Casino</strong> бонусы — это не просто красивые картинки с процентами, а сложный финансовый инструмент, который при правильном использовании может значительно увеличить ваш игровой банкролл. Однако, чтобы извлечь из них максимальную пользу, необходимо понимать внутреннюю механику начислений, условия отыгрыша и скрытые ограничения, которые часто остаются за кадром на других площадках.</p>
           
-          <h3>Анализ вейджера и стратегия отыгрыша</h3>
-          <p>Вейджер (Wager) — это множитель, определяющий объем ставок, необходимых для превращения бонусных средств в доступные для вывода. В отличие от конкурентов, где этот показатель часто скрыт мелким шрифтом, у нас он прозрачен. Например, при получении <strong>luckybear бонус без депозита</strong> с вейджером x30, сумма в 1000 рублей потребует оборота в 30 000 рублей. Оптимальная стратегия — распределение этого объема на слоты с высокой частотой выплат (Low Volatility), что снижает риск быстрого обнуления баланса.</p>
-          
-          <h3>Сравнение типов игроков и их выгод</h3>
+          <h3>Математика приветственного пакета</h3>
+          <p>Многие новички видят цифру «500%» и думают, что казино дарит им бесплатные деньги. На самом деле, бонус — это кредит доверия, который вы обязаны вернуть платформе через игру. Давайте разберем формулу на примере нашего стартового пакета. Если вы вносите 1000 рублей и получаете 500% бонуса, ваш баланс увеличивается на 5000 рублей. Но чтобы вывести эти средства, вам предстоит выполнить условие вейджера (Wager).</p>
+          <ul>
+            <li><strong>Вейджер x35:</strong> означает, что вам нужно сделать ставок на сумму 5000 * 35 = 175 000 рублей.</li>
+            <li><strong>Стратегия отыгрыша:</strong> Игры с высокой волатильностью могут быстро обнулить бонусный баланс, поэтому для отыгрыша лучше подходят слоты со средней дисперсией и высоким RTP.</li>
+            <li><strong>Максимальная ставка:</strong> Обычно ограничена суммой в 500 рублей во время выполнения условий вейджера.</li>
+          </ul>
+
+          <h3>Кэшбэк как инструмент страхования рисков</h3>
+          <p>В отличие от депозитных бонусов, кэшбэк в <strong>казино лаки бир</strong> работает как страховка ваших потерь. Каждую неделю мы возвращаем до 15% от суммы проигрыша на основной баланс без необходимости отыгрыша. Это уникальное предложение на рынке, которое позволяет вам продолжать игру даже после неудачной серии спинов. Кэшбэк начисляется автоматически каждый понедельник в 00:00 по московскому времени.</p>
+
+          <h3>Промокоды: Секретные ключи к привилегиям</h3>
+          <p>Регулярные игроки знают, что самые выгодные предложения часто скрыты за промокодами. Актуальные коды публикуются в нашем официальном Telegram-канале и рассылаются VIP-клиентам. Использование <strong>lucky bear промокод</strong> может дать вам дополнительные фриспины в новых слотах от Pragmatic Play или увеличенный процент к пополнению счета.</p>
+
+          <h3>Сравнение бонусных систем</h3>
           <table>
             <thead>
               <tr>
-                <th>Тип игрока</th>
-                <th>Рекомендуемый бонус</th>
-                <th>Цель использования</th>
+                <th>Характеристика</th>
+                <th>Lucky Bear Casino</th>
+                <th>Типичные конкуренты</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>Новичок</td>
-                <td>Приветственный пакет 500%</td>
-                <td>Изучение интерфейса и механики слотов</td>
+                <td>Вейджер</td>
+                <td>Прозрачный x35-x40</td>
+                <td>Скрытый x50 и выше</td>
               </tr>
               <tr>
-                <td>Стратег</td>
-                <td>Кэшбэк до 15%</td>
-                <td>Страховка рисков при игре по системе</td>
+                <td>Кэшбэк</td>
+                <td>До 15% без отыгрыша</td>
+                <td>До 10% с вейджером x10</td>
               </tr>
               <tr>
-                <td>Охотник за джекпотом</td>
-                <td>Фриспины (FS)</td>
-                <td>Шанс на крупный занос без вложений</td>
+                <td>Фриспины</td>
+                <td>Зачисляются мгновенно</td>
+                <td>Выдаются по 20 в день</td>
+              </tr>
+              <tr>
+                <td>Лимит ставки</td>
+                <td>До 500 RUB при отыгрыше</td>
+                <td>Часто ограничен 100 RUB</td>
               </tr>
             </tbody>
           </table>
 
-          <h3>Эволюция программы лояльности</h3>
-          <p>Наша система статусов не статична. Каждое ваше действие в <strong>Lucky Bear Games</strong> приносит очки опыта (XP). Достигая новых уровней, вы открываете доступ к эксклюзивным условиям: от персонального менеджера до увеличения лимитов на <strong>лакибир вывод на СБП</strong>. Это создает долгосрочную мотивацию оставаться в экосистеме бренда.</p>
-
-          <h3>Технические аспекты активации промокодов</h3>
-          <p>Использование <strong>lucky bear промокод 2026</strong> требует внимательности к срокам действия. Коды генерируются алгоритмами безопасности и имеют ограниченный "время жизни". Если вы столкнулись с ошибкой при вводе, проверьте отсутствие лишних пробелов и регистр символов. В случае технических сбоев, наша поддержка готова вручную начислить полагающиеся вам средства после проверки истории транзакций.</p>
-
-          <h3>Психология ответственной игры с бонусами</h3>
-          <p>Бонусы должны расширять ваши возможности, а не становиться причиной эмоционального выгорания. Устанавливайте личные лимиты времени и денег перед активацией любой акции. Помните, что <strong>казино лаки бир</strong> предоставляет инструменты самоконтроля, включая возможность временной блокировки аккаунта или установки депозитных ограничений. Играйте в удовольствие, используя дополнительные средства как ресурс для тестирования новых стратегий.</p>
+          <h3>Ответственная игра и бонусная политика</h3>
+          <p>Мы настоятельно рекомендуем активировать бонусы только в том случае, если вы готовы соблюдать правила отыгрыша. Если вы предпочитаете играть без ограничений на вывод средств, вы всегда можете отказаться от участия в бонусной программе в настройках профиля. Помните, что главная цель бонусов — расширять ваши возможности, а не становиться причиной эмоционального выгорания.</p>
           
           <blockquote>
             <strong>Инсайдерский совет:</strong> Не гонитесь за максимальным размером бонуса. Иногда меньшая сумма с более низким вейджером оказывается выгоднее для реального вывода, чем огромный процент с невыполнимыми условиями оборота.
